@@ -1,0 +1,5 @@
+{
+  "name": "TripMate AI Expense Tracker",
+  "description": "A smart trip expense tracker that provides AI-powered insights to help you manage your budget. Log expenses, set category budgets, and get personalized savings tips from Gemini.",
+  "requestFramePermissions": []
+}
